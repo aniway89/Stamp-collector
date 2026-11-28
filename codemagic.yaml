@@ -6,11 +6,18 @@ workflows:
     max_build_duration: 60
 
     environment:
-      node: v22.11.0
+      node: v22.12.0
 
     scripts:
       - name: Install dependencies
-        script: npm ci
+        script: npm ci --include=optional
+
+      - name: Verify Node and Rolldown
+        script: |
+          node -v
+          npm -v
+          npm config get omit
+          npm ls rolldown @rolldown/binding-darwin-arm64
 
       - name: Build Vite application
         script: npm run build
@@ -39,7 +46,7 @@ workflows:
       app_store_connect: YOUR_APPLE_INTEGRATION_NAME
 
     environment:
-      node: v22.11.0
+      node: v22.12.0
       xcode: latest
       cocoapods: default
 
@@ -49,7 +56,14 @@ workflows:
 
     scripts:
       - name: Install dependencies
-        script: npm ci
+        script: npm ci --include=optional
+
+      - name: Verify Node and Rolldown
+        script: |
+          node -v
+          npm -v
+          npm config get omit
+          npm ls rolldown @rolldown/binding-darwin-arm64
 
       - name: Build Vite application
         script: npm run build
