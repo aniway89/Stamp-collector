@@ -10,7 +10,7 @@ workflows:
       java: 21
 
       android_signing:
-        - stamp-collector-release
+        - "Ayan Khan"
 
     scripts:
       - name: Install dependencies
