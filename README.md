@@ -6,12 +6,23 @@
 
   You can stack your collected stamps and watch your collection grow as you travel.
 
+
+## Screenshots
+
+<p align="center">
+  <img src="./Screenshots/Onboarding.png" width="150">
+  <img src="./Screenshots/Home.png" width="150">
+  <img src="./Screenshots/Place_Details.png" width="150">
+</p>
+
+
+
 ## Tech Stack
   - **Vite + Reac** - Frontend Development.
   - **Typescrip** - Application logic.
   - **Capacito** - Building native Android and Ios App.
     > Cant able to build the ios version of app because i dont have any iso device to test it on. 
-  - **Scss and Cs** - Styling and UI Design.
+  - **SCSS and CSS** - Styling and UI Design.
   - **Json** - City Data and stamp information.
 
 ## Project Major files
@@ -61,5 +72,6 @@ npx cap open android
 *made because I never abel to travel across cities.*
 
 *I have a collection 2 cities, How many you get?*
+
 
 
