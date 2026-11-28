@@ -58,6 +58,8 @@ npx cap open android
   [**Download Stamp Collector (APK)**](https://github.com/aniway89/Stamp-collector/releases/download/APK/Stamp-collector.apk)
 
 
-*made because I never abel to travl across cities. I have a collection 2 cities, How many you get?*
+*made because I never abel to travel across cities.*
+
+*I have a collection 2 cities, How many you get?*
 
 
