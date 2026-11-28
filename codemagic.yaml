@@ -7,6 +7,7 @@ workflows:
 
     environment:
       node: v22.12.0
+      java: 21
 
     scripts:
       - name: Install dependencies
@@ -28,6 +29,12 @@ workflows:
       - name: Configure Android SDK
         script: echo "sdk.dir=$ANDROID_SDK_ROOT" > android/local.properties
 
+      - name: Verify Java
+        script: |
+          java -version
+          javac -version
+          echo $JAVA_HOME
+          
       - name: Build APK
         script: |
           cd android
