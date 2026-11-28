@@ -1,5 +1,15 @@
+
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+dist-ssr/
+build/
+coverage/
+
 # Logs
-logs
+logs/
 *.log
 npm-debug.log*
 yarn-debug.log*
@@ -7,36 +17,13 @@ yarn-error.log*
 pnpm-debug.log*
 lerna-debug.log*
 
-node_modules
-dist
-dist-ssr
-*.local
-
-# Editor directories and files
-.vscode/*
-!.vscode/extensions.json
-.idea
-.DS_Store
-*.suo
-*.ntvs*
-*.njsproj
-*.sln
-*.sw?
-
-# Dependencies
-node_modules/
-
-# Build output
-dist/
-build/
-coverage/
-
 # Environment variables and secrets
 .env
 .env.*
 !.env.example
+*.local
 
-# Capacitor local configuration
+# Capacitor
 android/local.properties
 
 # Android generated files
@@ -45,42 +32,42 @@ android/**/build/
 android/captures/
 android/.idea/
 
+# Keep Android Gradle wrapper
+!android/gradle/wrapper/gradle-wrapper.jar
+
 # iOS generated files
 ios/**/build/
 ios/**/DerivedData/
 ios/**/xcuserdata/
-ios/**/.DS_Store
 ios/**/Pods/
+ios/**/Target Support Files/
+ios/**/Manifest.lock
 
-# Xcode user-specific files
+# Xcode user files
 *.xcuserstate
 *.xccheckout
 *.moved-aside
 *.hmap
 *.ipa
-*.dSYM.zip
 *.dSYM
+*.dSYM.zip
 
-# CocoaPods generated support files
-ios/**/Target Support Files/
-ios/**/Manifest.lock
-
-# IDE settings
+# IDE
 .idea/
-.vscode/
+.vscode/*
+!.vscode/extensions.json
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
 *.swp
 *.swo
 
-# Operating system files
+# Operating system
 .DS_Store
 Thumbs.db
 desktop.ini
-
-# Logs
-*.log
-npm-debug.log*
-yarn-debug.log*
-pnpm-debug.log*
 
 # Temporary files
 *.tmp
