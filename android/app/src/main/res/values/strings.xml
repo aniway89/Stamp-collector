@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">stamp-collector</string>
+    <string name="title_activity_main">stamp-collector</string>
+    <string name="package_name">com.stamper.app</string>
+    <string name="custom_url_scheme">com.stamper.app</string>
+</resources>

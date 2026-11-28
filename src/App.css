@@ -1,0 +1,310 @@
+
+@import url('https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..800;1,400..800&family=Forum&family=Varela+Round&display=swap');
+
+* {
+  box-sizing: border-box;
+}
+
+
+.VR { font-family: "Varela Round", sans-serif; }
+.VT { font-family: "EB Garamond", serif; }
+.SUB { font-family: "Forum", serif; }
+
+
+
+.Collecton {
+  text-align: center;
+  line-height: 1.2;
+  font-size: 40px;
+  font-weight: 900;
+  text-transform: uppercase;
+  margin: 20% 10% 0;
+  -webkit-mask-image: linear-gradient(to bottom, black 55%, rgba(0,0,0,.7) 75%, transparent 100%);
+  mask-image: linear-gradient(to bottom, black 55%, rgba(0,0,0,.7) 75%, transparent 100%);
+}
+
+
+
+.stamp-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 40px;
+  width: 100%;
+  padding: 1px 30px 120px;
+  overflow-x: clip;
+}
+
+.stamp-card {
+  width: 100%;
+  min-width: 0;
+}
+
+.stamp-card-img-box {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  aspect-ratio: 1;
+  background-color: rgb(224, 212, 161);
+  border-radius: 2px;
+  padding: 12px;
+  margin-top: 15%;
+}
+
+.stamp-card-img-box::before {
+  content: "";
+  position: absolute;
+  inset: -3px;
+  border: 6px dotted #efeeee;
+  pointer-events: none;
+}
+
+.flex {
+  display: flex;
+  min-width: 0;
+}
+
+.flex-c {
+  display: flex;
+  flex-direction: column;
+}
+
+.align-center {
+  align-items: center;
+  justify-content: space-between;
+}
+
+.Count_to_unlock {
+  color: black;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.Locked {
+  filter: grayscale(1);
+}
+
+.City-title {
+  margin-top: 10px;
+  font-size: 16px;
+  font-weight: bolder;
+  overflow-wrap: anywhere;
+  gap: 5px;
+}
+
+.discription {
+  font-size: 12px;
+  line-height: 1.1;
+}
+
+.Locked .discription {
+  font-size: 14px;
+  color: black;
+}
+
+.move_left {
+  margin-left: 2px;
+}
+
+
+
+.stamp_info {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  width: 100%;
+}
+
+.stamp_info::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: url('./assets/Paris.png') center / cover no-repeat;
+  opacity: 0.42;
+  -webkit-mask-image: linear-gradient(to bottom, black 0%, black 40%, transparent 60%);
+  mask-image: linear-gradient(to bottom, black 0%, black 40%, transparent 60%);
+}
+
+.Info_container {
+  min-height: 100svh;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  padding: 65px 24px 25px;
+}
+
+
+.top_crosss {
+  position: absolute;
+  top: 16px;
+  left: 16px;
+  z-index: 5;
+  border-radius: 50%;
+  background: white;
+  display: grid;
+  place-content: center;
+  padding: 4px;
+}
+
+
+.stamp-card-img-box-detail {
+  position: relative;
+  isolation: isolate;
+  flex-shrink: 0;
+  width: clamp(190px, 70vw, 310px);
+  aspect-ratio: 1;
+  margin-top: 15%;
+  color: var(--stamp-color, #d6c6a8);
+}
+
+
+.stamp-frame-image {
+  position: absolute;
+  inset: 14px;
+  z-index: 1;
+  overflow: hidden;
+}
+
+.stamp_card_img,
+.Stamp {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+
+
+.stamp-border-svg {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+  pointer-events: none;
+}
+
+
+.Stamp_country_city {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 15%;
+  width: 100%;
+  text-align: center;
+}
+
+.City_Title {
+  text-transform: uppercase;
+  font-size: clamp(34px, 9vw, 48px);
+  line-height: 1;
+  color: rgb(31, 31, 31);
+  font-weight: 800;
+}
+
+.Country {
+  font-size: 22px;
+  margin-top: 8px;
+  color: #434242;
+}
+
+
+.information_about_city {
+  text-align: center;
+  font-size: 13px;
+  line-height: 1.7;
+  max-width: 420px;
+  width: 80%;
+  margin: 24px auto 0;
+  color: #6a6a6a;
+}
+
+.when-you-got {
+  font-size: 11px;
+  line-height: 1.6;
+  text-align: center;
+  width: 100%;
+  max-width: 360px;
+  margin-top: auto;
+  padding-top: 30px;
+}
+
+#city {
+  font-weight: bold;
+}
+
+
+/* .stamp-card-img-box{
+  rotate: 5deg;
+}
+.r-15{
+  rotate: -10deg;
+}
+
+ */
+
+
+
+
+
+
+
+.stamp-card-img-box {
+  rotate: var(--stamp-rotation, 0deg);
+  transition: rotate 0.25s ease;
+}
+
+.stamp_info::before {
+  background-image: var(--stamp-background);
+}
+
+
+
+@media (max-width: 380px) {
+  .Info_container {
+    padding: 60px 18px 20px;
+  }
+
+  .stamp-card-img-box-detail {
+    width: min(70vw, 260px);
+  }
+
+  .City_Title {
+    font-size: 34px;
+  }
+
+  .Country {
+    font-size: 19px;
+  }
+
+  .information_about_city {
+    font-size: 12px;
+    margin-top: 18px;
+  }
+
+  .stamp-grid {
+    gap: 12px;
+    padding: 100px 12px 60px;
+  }
+}
+
+@media (min-width: 700px) {
+  .Info_container {
+    padding-top: 75px;
+    padding-bottom: 35px;
+  }
+
+  .stamp-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    max-width: 1100px;
+    margin: auto;
+  }
+
+  .information_about_city {
+    font-size: 14px;
+  }
+}

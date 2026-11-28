@@ -1,0 +1,118 @@
+.Onboarding {
+    width: 100%;
+    height: 100dvh;
+    display: grid;
+    place-content: center;
+    overflow: hidden;
+    box-sizing: border-box;
+
+
+}
+
+.flot {
+    z-index: 1;
+    padding: 40px;
+    transform: translateX(70%) translateY(-35%);
+
+}
+
+.onboard {
+    /* opacity: 7; */
+    -webkit-filter: grayscale(0.4);
+    opacity: 0.97;
+}
+
+.above {
+    position: absolute;
+    z-index: 2;
+    width: 95%;
+    height: 60dvh;
+    margin-left: 2.5%;
+    margin-top: 40%;
+    padding: 10px 30px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-direction: column;
+}
+
+.r0 {
+    transform: translateX(-150%) translateY(90%) rotate(-20deg);
+
+}
+
+.r1 {
+    transform: translateX(-60%) translateY(30%);
+    rotate: 15deg;
+
+}
+
+.r2 {
+    rotate: -20deg;
+    margin-top: -40px;
+
+}
+
+.r3 {
+    rotate: 40deg;
+}
+
+
+
+
+
+.onboard_text{
+    text-align: center;
+    margin-top: 60px;
+    margin-bottom: -30px;
+
+}
+
+.stamp-card-img-box-onboard {
+    position: relative;
+    isolation: isolate;
+    flex-shrink: 0;
+    width: clamp(10px, 50vw, 310px);
+    aspect-ratio: 1;
+    /* margin-top: 15%; */
+    color: var(--stamp-color, #d6c6a8);
+}
+
+
+.stamp-frame-image-onboarding {
+    position: absolute;
+    inset: 5px;
+    z-index: 1;
+    overflow: hidden;
+}
+
+.stamp_card_img,
+.Stamp {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+
+
+.stamp-border-svg {
+    position: absolute;
+    inset: 0;
+    z-index: 2;
+    width: 100%;
+    height: 100%;
+    overflow: visible;
+    pointer-events: none;
+}
+
+
+button {
+    width: 70%;
+    height: 50px;
+    border-radius: 30px;
+    background-color:#292b31 ;
+    outline: none;
+    border: none;
+    
+}
