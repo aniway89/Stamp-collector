@@ -34,12 +34,12 @@ workflows:
           java -version
           javac -version
           echo $JAVA_HOME
-          
+
       - name: Build APK
         script: |
           cd android
           chmod +x gradlew
-          ./gradlew assembleDebug
+          ./gradlew assembleRelease
 
     artifacts:
       - android/app/build/outputs/apk/**/*.apk
