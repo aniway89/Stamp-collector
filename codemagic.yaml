@@ -8,7 +8,7 @@ workflows:
     environment:
       node: v22.12.0
       java: 21
-      
+
       android_signing:
         - stamp-collector-release
 
@@ -42,7 +42,7 @@ workflows:
         script: |
           cd android
           chmod +x gradlew
-          ./gradlew assembleRelease
+          ./gradlew assembleDebug
 
     artifacts:
       - android/app/build/outputs/apk/**/*.apk
