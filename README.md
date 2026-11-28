@@ -1,32 +1,63 @@
-# React + TypeScript + Vite
+# Stamp-collector
+*An app made to make visiting cities more fun*
+  Every city you visit gives you a chance to unlock its own stamp. Collect stamps from different cities, build your collection, and keep track of the places you've explored.
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+  The app also shares a small fact about each city, so you can learn something new along the way.
 
-Currently, two official plugins are available:
+  You can stack your collected stamps and watch your collection grow as you travel.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Tech Stack
+  - **Vite + Reac** - Frontend Development.
+  - **Typescrip** - Application logic.
+  - **Capacito** - Building native Android and Ios App.
+    > Cant able to build the ios version of app because i dont have any iso device to test it on. 
+  - **Scss and Cs** - Styling and UI Design.
+  - **Json** - City Data and stamp information.
 
-## React Compiler
+## Project Major files
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
 
-## Expanding the Oxlint configuration
+  | File / Folder | Purpose |
+  |---|---|
+  |`src/data/cities.json` | City information, coordinates, and stamp data. | 
+  |`src/services` | Location and visit-tracking logic.|
+  |`src/database/` | Data structures and application types. |
+  |`src/App.tsx` | Main application logic and screen management. |
+  |`src/Stamp.tsx` | Stamp gallery and collection interface. |
+| `src/Stamp_info.tsx` | Individual city stamp details. |
+| `src/Onboarding.tsx` | First-time user introduction. |
+| `src/Loading.tsx` | Application loading screen. |
 
-If you are developing a production application, we recommend enabling type-aware lint rules by installing `tsrs` and editing `.oxlintrc.json`:
 
-```json
-{
-  "$schema": "./node_modules/oxlint/configuration_schema.json",
-  "plugins": ["react", "typescript", "oxc"],
-  "options": {
-    "typeAware": true
-  },
-  "rules": {
-    "react/rules-of-hooks": "error",
-    "react/only-export-components": ["warn", { "allowConstantExport": true }]
-  }
-}
+
+## Running Locally 
+
+``` bash 
+# Clone the repository
+git clone https://github.com/aniway89/stamp-collector.git
+
+# Navigate into the project
+cd stamp-collector
+
+# Install dependencies
+npm install
+
+# Start Development server
+npm run dev
+
 ```
 
-See the [Oxlint rules documentation](https://oxc.rs/docs/guide/usage/linter/rules) for the full list of rules and categories.
+## Building for Android
+
+```bash
+npm run build
+npx cap sync android
+npx cap open android
+```
+> you can also download it as i already build it. 
+  > [**Download Stamp Collector (APK)**](./Stamp-collector.apk)
+
+
+*made because I never abel to travl across cities. I have a collection 2 cities, How many you get?*
+
+
