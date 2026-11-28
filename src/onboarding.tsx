@@ -11,7 +11,7 @@ function Onboarding({ onComplete }: OnboardingProps) {
     <div className="Onboarding">
       <div className="flot">
         <div className="stamp-card-img-box-onboard onboard r0">
-          <div className="stamp-frame-image">
+          <div className="stamp-frame-image-onboarding">
             <img
               src={SR1}
               className="stamp_card_img"
@@ -53,7 +53,7 @@ function Onboarding({ onComplete }: OnboardingProps) {
           </svg>
         </div>
         <div className="stamp-card-img-box-onboard onboard r1">
-          <div className="stamp-frame-image">
+          <div className="stamp-frame-image-onboarding">
             <img
               src={SR1}
               className="stamp_card_img"
@@ -95,7 +95,7 @@ function Onboarding({ onComplete }: OnboardingProps) {
           </svg>
         </div>
         <div className="stamp-card-img-box-onboard onboard r2">
-          <div className="stamp-frame-image">
+          <div className="stamp-frame-image-onboarding">
             <img
               src={SR1}
               className="stamp_card_img"
@@ -137,7 +137,7 @@ function Onboarding({ onComplete }: OnboardingProps) {
           </svg>
         </div>
         <div className="stamp-card-img-box-onboard onboard r3">
-          <div className="stamp-frame-image">
+          <div className="stamp-frame-image-onboarding">
             <img
               src={SR1}
               className="stamp_card_img"

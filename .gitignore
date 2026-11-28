@@ -7,7 +7,7 @@ dist/
 dist-ssr/
 build/
 coverage/
-
+.stamp-collector-release
 # Logs
 logs/
 *.log
