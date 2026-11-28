@@ -1,5 +1,5 @@
 # Stamp-collector
-*An app made to make visiting cities more fun*
+*An app made to make visiting cities more fun.*
   Every city you visit gives you a chance to unlock its own stamp. Collect stamps from different cities, build your collection, and keep track of the places you've explored.
 
   The app also shares a small fact about each city, so you can learn something new along the way.
@@ -55,7 +55,7 @@ npx cap sync android
 npx cap open android
 ```
 > you can also download it as i already build it. 
-  > [**Download Stamp Collector (APK)**](./Stamp-collector.apk)
+  [**Download Stamp Collector (APK)**](https://github.com/aniway89/Stamp-collector/releases/download/APK/Stamp-collector.apk)
 
 
 *made because I never abel to travl across cities. I have a collection 2 cities, How many you get?*
